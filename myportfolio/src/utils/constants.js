@@ -15,7 +15,6 @@ export const PERSONAL_INFO = {
 
 export const SOCIAL_LINKS = {
     github: 'https://github.com',
-    email: 'kongchanlina3@gmail.com',
     telegram: '+855 87825951'
 };
 
